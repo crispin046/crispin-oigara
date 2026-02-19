@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <!-- Homepage -->
   <url>
-    <loc>https://crispinoigara.com</loc>
+    <loc>https://crispin046.github.io/crispin-oigara</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <lastmod>2026-02-19</lastmod>
@@ -11,7 +11,7 @@
 
   <!-- Solutions Section -->
   <url>
-    <loc>https://crispinoigara.com#solutions</loc>
+    <loc>https://crispin046.github.io/crispin-oigara#solutions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <lastmod>2026-02-19</lastmod>
@@ -19,7 +19,7 @@
 
   <!-- Services Section -->
   <url>
-    <loc>https://crispinoigara.com#services</loc>
+    <loc>https://crispin046.github.io/crispin-oigara#services</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <lastmod>2026-02-19</lastmod>
@@ -27,7 +27,7 @@
 
   <!-- Insights Section (Blog/Articles) -->
   <url>
-    <loc>https://crispinoigara.com#insights</loc>
+    <loc>https://crispin046.github.io/crispin-oigara#insights</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <lastmod>2026-02-19</lastmod>
@@ -35,7 +35,7 @@
 
   <!-- About Section -->
   <url>
-    <loc>https://crispinoigara.com#about</loc>
+    <loc>https://crispin046.github.io/crispin-oigara#about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <lastmod>2026-02-19</lastmod>
@@ -43,7 +43,7 @@
 
   <!-- Skills Section -->
   <url>
-    <loc>https://crispinoigara.com#skills</loc>
+    <loc>https://crispin046.github.io/crispin-oigara#skills</loc>
     <changefreq>quarterly</changefreq>
     <priority>0.7</priority>
     <lastmod>2026-02-19</lastmod>

@@ -24,3 +24,7 @@ build/
 # Dependencies
 .yarn/cache/
 .yarn/install-state.gz
+
+# Temporary files
+tmpclaude-*
+app/tmpclaude-*
