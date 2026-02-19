@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Homepage -->
+  <url>
+    <loc>https://crispinoigara.com</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <lastmod>2026-02-19</lastmod>
+  </url>
+
+  <!-- Solutions Section -->
+  <url>
+    <loc>https://crispinoigara.com#solutions</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <lastmod>2026-02-19</lastmod>
+  </url>
+
+  <!-- Services Section -->
+  <url>
+    <loc>https://crispinoigara.com#services</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <lastmod>2026-02-19</lastmod>
+  </url>
+
+  <!-- Insights Section (Blog/Articles) -->
+  <url>
+    <loc>https://crispinoigara.com#insights</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-02-19</lastmod>
+  </url>
+
+  <!-- About Section -->
+  <url>
+    <loc>https://crispinoigara.com#about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-02-19</lastmod>
+  </url>
+
+  <!-- Skills Section -->
+  <url>
+    <loc>https://crispinoigara.com#skills</loc>
+    <changefreq>quarterly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-02-19</lastmod>
+  </url>
+</urlset>
